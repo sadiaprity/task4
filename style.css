@@ -1,0 +1,117 @@
+
+body {
+  background: #fff;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  position: fixed;
+  width: 100%;
+  padding: 4rem 10rem;
+  box-sizing: border-box;
+
+}
+
+.nav-left {
+  display: flex;
+   gap: 4rem; 
+}
+
+.nav-left a {
+  text-decoration: none;
+  color: rgb(155, 155, 155);
+  font-weight: 600;
+  gap: 1.2rem;
+}
+
+.nav-left a:hover ,.nav-right i:hover {
+  color: black;
+}
+
+.nav-right {
+  display: flex;
+  gap:4rem;; 
+  margin-left: auto; 
+}
+
+.nav-right i {
+  font-size: 1.2rem;
+  color: rgb(155, 155, 155);
+  cursor: pointer;
+}
+
+.content-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: 80vh;
+
+}
+
+.text-side {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 10rem;
+}
+
+.text-side h1 {
+  font-size: 4rem;
+  color: black;
+  margin-bottom: 0.5rem;
+}
+
+.text-side p {
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.5;
+}
+
+.text-side button {
+  padding: 0.75rem 1rem;
+  border: none;
+  background: rgb(200, 200, 1);
+  color: black;
+  border-radius: 4px;
+  font-size: 1.2rem;
+  margin-right: 12rem;
+}
+
+.image-side {
+  max-width: 60%;
+  margin-top: 8rem;
+  margin-right: 12rem;
+}
+
+.image-side img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+footer {
+  margin-left: 10rem;
+}
+
+.dots {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.active {
+  background:rgb(200, 200, 1);
+}
+
